@@ -1,12 +1,12 @@
 # My First Project
 
-A simple project to lern how open source contribution works.
+A simple project to learn how open source contribution works.
 
 ## What this project does
 
 This is a starter project for practicing Git and GitHub workflows.
 
-## How to contribut
+## How to contribute
 
 1. Fork this repository
 2. Create a new branch
